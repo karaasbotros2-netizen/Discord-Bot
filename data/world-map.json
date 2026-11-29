@@ -1,0 +1,32 @@
+{
+  "asset": "/world-map-assets/ptfs-world-map-clean.png",
+  "mapType": "image",
+  "calibrated": true,
+  "localProjection": {
+    "east": { "x": 44.2049, "y": 0.3186 },
+    "south": { "x": -0.2074, "y": 43.2164 }
+  },
+  "calibrationPoints": [
+    { "id": "image-ipph", "mapX": 1265, "mapY": 466, "ptfsX": 18320, "ptfsY": -20456 },
+    { "id": "image-izol", "mapX": 1515, "mapY": 704, "ptfsX": 44758, "ptfsY": 3280 },
+    { "id": "image-ibth", "mapX": 1063, "mapY": 639, "ptfsX": 5756, "ptfsY": -4501 },
+    { "id": "image-irfd", "mapX": 941, "mapY": 975, "ptfsX": -2881, "ptfsY": 20064 },
+    { "id": "image-isau-approx", "mapX": 368, "mapY": 1045, "ptfsX": -46107, "ptfsY": 27523 },
+    { "id": "image-itko", "mapX": 857, "mapY": 264, "ptfsX": -7541, "ptfsY": -32296 },
+    { "id": "image-ikfl", "mapX": 400, "mapY": 671, "ptfsX": -43088, "ptfsY": -1587 },
+    { "id": "image-iskp-approx", "mapX": 1310, "mapY": 856, "ptfsX": 25444, "ptfsY": 13157 },
+    { "id": "image-ilar", "mapX": 1254, "mapY": 1119, "ptfsX": 21260, "ptfsY": 32419 }
+  ],
+  "opacity": 0.9,
+  "locations": [
+    { "id": "IPPH", "name": "Perth / IPPH", "mapX": 1265, "mapY": 466, "ptfsX": 18320, "ptfsY": -20456 },
+    { "id": "IZOL", "name": "Izolirani / IZOL", "mapX": 1515, "mapY": 704, "ptfsX": 44758, "ptfsY": 3280 },
+    { "id": "IBTH", "name": "Saint Barthélemy / IBTH", "mapX": 1063, "mapY": 639, "ptfsX": 5756, "ptfsY": -4501 },
+    { "id": "IRFD", "name": "Greater Rockford / IRFD", "mapX": 941, "mapY": 975, "ptfsX": -2881, "ptfsY": 20064 },
+    { "id": "ISAU", "name": "Sauthemptona / ISAU", "mapX": 368, "mapY": 1045, "ptfsX": -46107, "ptfsY": 27523 },
+    { "id": "ITKO", "name": "Tokyo / ITKO", "mapX": 857, "mapY": 264, "ptfsX": -7541, "ptfsY": -32296 },
+    { "id": "IKFL", "name": "Keflavik / IKFL", "mapX": 400, "mapY": 671, "ptfsX": -43088, "ptfsY": -1587 },
+    { "id": "ISKP", "name": "Skopelos / ISKP", "mapX": 1310, "mapY": 856, "ptfsX": 25444, "ptfsY": 13157 },
+    { "id": "ILAR", "name": "Cyprus / ILAR", "mapX": 1254, "mapY": 1119, "ptfsX": 21260, "ptfsY": 32419 }
+  ]
+}
