@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. Copy `.env.example` to `.env` and set `DISCORD_TOKEN` to the bot token.
+1. Copy `.env.example` to `.env` and set `DISCORD_BOT_TOKEN` to the bot token. The legacy `DISCORD_TOKEN` name is still accepted.
 2. In the Discord Developer Portal, enable the **Server Members Intent** and **Message Content Intent** for the bot.
 3. Give the bot access to the server and to audit-log channel `1575325257147875348`, including **View Channel**, **Send Messages**, and **Embed Links**.
 4. Give the bot **View Channel**, **Read Message History**, **Send Messages**, and **Embed Links** in flight-request channel `1575299636673912932`.

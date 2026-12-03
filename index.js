@@ -15,7 +15,7 @@ const {
   PermissionFlagsBits
 } = require("discord.js");
 
-const token = process.env.DISCORD_TOKEN;
+const token = process.env.DISCORD_BOT_TOKEN || process.env.DISCORD_TOKEN;
 const auditLogChannelId = "1575325257147875348";
 const flightRequestChannelId = "1575299636673912932";
 const projectFlightBoardMarker = "Ryanair | ATC24 Project Flight Selections";
@@ -29,7 +29,7 @@ let dmHistory = [];
 let flightBoardUpdateQueue = Promise.resolve();
 
 if (!token) {
-  console.error("Missing DISCORD_TOKEN. Add your bot token to the .env file.");
+  console.error("Missing DISCORD_BOT_TOKEN. Add your bot token to the .env file.");
   process.exit(1);
 }
 
